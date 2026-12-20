@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://leroy-menuisier-domene.fr/sitemap.xml
